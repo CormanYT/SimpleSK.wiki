@@ -28,8 +28,17 @@
 ## Lowercase Text From Number To Number
 **Usage:** lowercase <text> (from/between/at) <integer> [and/to] <integer>
 
-**Description:** Return a string but with certain characters capitalized.
+**Description:** Return a string but with certain characters in lowercase.
 
 **Example:**
 
 ![](https://i.imgur.com/ku6Qd72.jpg)
+
+##Capitalize Text From Number To Number
+**Usage:** capitalize <text> (from/between/at) <integer> [and/to] <integer>
+
+**Description:** Return a string but with certain characters capitalized.
+
+**Example:**
+
+![](https://i.imgur.com/v7APx5L.jpg)
