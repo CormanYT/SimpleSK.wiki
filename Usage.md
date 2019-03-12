@@ -1,12 +1,16 @@
 ## Last Damager Of Entity
 **Usage:** last (damager/attacker) [of] <entity>
 
+**Description:** Returns the last entity to attack or damage another entity.
+
 **Example:**
 
 ![](https://i.imgur.com/2CKnoqk.jpg)
 
 ## List as a String
 **Usage:** <list of text> as [a] (text/string)
+
+**Description:** Returns a string, the list with all values put into one string split by nothing.
 
 **Example:**
 
@@ -15,12 +19,16 @@
 ## Line Number Of Item
 **Usage:** line <integer> (of/from/in/at) <item>
 
+**Description:** Get the line number of lore of any item.
+
 **Example:**
 
 ![](https://i.imgur.com/FADflpo.jpg)
 
 ## Lowercase Text From Number To Number
 **Usage:** lowercase <text> (from/between/at) <integer> [and/to] <integer>
+
+**Description:** Return a string but with certain characters capitalized.
 
 **Example:**
 
