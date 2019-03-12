@@ -5,7 +5,7 @@
 
 **Example:**
 
-![Death Message](https://i.imgur.com/2CKnoqk.jpg)
+![](https://i.imgur.com/2CKnoqk.jpg)
 
 ## List as a String
 **Usage:** <list of text> as [a] (text/string)
