@@ -42,3 +42,12 @@
 **Example:**
 
 ![](https://i.imgur.com/v7APx5L.jpg)
+
+## From Number To Number In List
+**Usage:** (from/between) <integer> (to/and) <integer> (in/at/of) [list] <list>
+
+**Description:** Will get certain items of a list and return it at a list from the first integer to the second one.
+
+**Example:** 
+
+![](https://i.imgur.com/5FpaAJH.jpg)
