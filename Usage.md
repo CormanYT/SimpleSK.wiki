@@ -132,11 +132,19 @@ These are tags which store data inside of an entity. These are deleted on the de
 
 **Description:** Get all of the values of the tags of an entity.
 
+**Example:** 
+
+![](https://i.imgur.com/p65ILmW.jpg)
+
 ## Tag Name Of Entity
 
 **Usage:** tag NAME of ENTITY
 
 **Description:** Get a certain tag of an entity.
+
+**Example:**
+
+![](https://i.imgur.com/my2VJ57.jpg)
 
 ## Set Tag NAME Of Entity To TEXT
 
@@ -144,11 +152,19 @@ These are tags which store data inside of an entity. These are deleted on the de
 
 **Description:** Set a certain tag of an entity to either a text, or an integer.
 
+**Example:**
+
+![](https://i.imgur.com/44WrXCG.jpg)
+
 ## Increase Tag Name Of Entity By Number
 
 **Usage:** increase tag NAME of ENTITY by NUMBER
 
 **Description:** Increase a certain tag by a certain number.
+
+**Example:**
+
+![](https://i.imgur.com/2m1Cqb6.jpg)
 
 ## Remove Number From Tag NAME Of Entity
 
