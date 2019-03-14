@@ -121,3 +121,33 @@ These ones might be the most helpful expressions, but they are the most basic on
 **Description:** Get the number of person of an entity type killed by a certain entity
 
 ![](https://i.imgur.com/RJGFXJE.jpg)
+
+# Entity Tags
+
+These are tags which store data inside of an entity. These are deleted on the death/respawn of any entity.
+
+## All Of Entity's Tags
+
+## Tag String Of Entity
+
+## Set Tag String Of Entity To String
+
+## Increase Tag String Of Entity By Number
+
+## Remove Number From Tag String Of Entity
+
+## Delete Tag String Of Entity
+
+# Cooldowns
+
+These are cooldowns which can be started for a timespan, forcefully ended, and you can find the timespan of when it will end.
+
+## Force End Cooldown Text
+
+## Start Cooldown Text For Timespan
+
+## Cooldown Text Exists
+
+## Time Until Cooldown Text Expires
+
+## Active Cooldowns
