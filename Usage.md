@@ -1,4 +1,4 @@
-#Basic Utility Expressions
+#Basic Utility Expressions (and Conditions)
 
 ## Last Damager Of Entity
 **Usage:** last (damager/attacker) [of] <entity>
@@ -76,10 +76,44 @@
 
 ## Group Text Exists
 
+**Usage:** group <text> exists
+
+**Requires:** Permission Plugin E.C: LuckPerms or PermissionsEx
+
+**Description:** Check if a group or rank exists.
+
+![](https://i.imgur.com/P81c7yk.jpg)
+
 ## Regions of Entity
+
+**Usage:** region[s] of <entity> OR <entity>'s regions
+
+**Requires:** Region Plugin E.C: WorldGuard
+
+**Description:** Get all regions that an entity is in.
+
+![](https://i.imgur.com/Ypul49i.jpg)
 
 ## Last Command Of Player
 
+**Usage:** last (command/cmd) of <player>
+
+**Description:** Get the last full command of a player.
+
+![](https://i.imgur.com/u2vcnJw.jpg)
+
 ## All Of Entity's Kills On Type Entity Type
 
+**Usage:** [all of] <entity>'s kills of [type] <entity type>
+
+**Description:** Get the number of person of an entity type killed by a certain entity
+
+![](https://i.imgur.com/ATUqxIn.jpg)
+
 ## All Of Entity's Deaths By Type Entity Type
+
+**Usage:** [all of] <entity>'s deaths by [type] <entity type>
+
+**Description:** Get the number of person of an entity type killed by a certain entity
+
+![](https://i.imgur.com/RJGFXJE.jpg)
