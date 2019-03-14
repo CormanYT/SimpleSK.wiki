@@ -128,15 +128,39 @@ These are tags which store data inside of an entity. These are deleted on the de
 
 ## All Of Entity's Tags
 
+**Usage:** [all [of]] <entity>'s tags OR [all] tags of <entity>
+
+**Description:** Get all of the values of the tags of an entity.
+
 ## Tag String Of Entity
+
+**Usage:** tag <string> of <entity>
+
+**Description:** Get a certain string of an entity.
 
 ## Set Tag String Of Entity To String
 
+**Usage:** set tag <string> of <entity> to <string or integer>
+
+**Description:** Set a certain tag of an entity to either a string, or an integer.
+
 ## Increase Tag String Of Entity By Number
+
+**Usage:** increase tag <text> of <entity> by <number>
+
+**Description:** Increase a certain tag by a certain number.
 
 ## Remove Number From Tag String Of Entity
 
+**Usage:** remove <number> from tag <text> of <entity>
+
+**Description:** Decrease a tag of an entity by a number.
+
 ## Delete Tag String Of Entity
+
+**Usage:** delete tag <string> of <entity>
+
+**Description:** Completely delete a certain tag of an entity.
 
 # Cooldowns
 
