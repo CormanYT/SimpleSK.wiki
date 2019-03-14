@@ -1,3 +1,5 @@
+#Basic Utility Expressions
+
 ## Last Damager Of Entity
 **Usage:** last (damager/attacker) [of] <entity>
 
@@ -71,3 +73,13 @@
 **Example:**
 
 ![](https://i.imgur.com/sUxDGZ9.jpg)
+
+## Group Text Exists
+
+## Regions of Entity
+
+## Last Command Of Player
+
+## All Of Entity's Kills On Type Entity Type
+
+## All Of Entity's Deaths By Type Entity Type
