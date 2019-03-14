@@ -1,5 +1,9 @@
 # Basic Utility Expressions (and Conditions)
 
+These are basic conditions and expressions which don't depend on each other, and aren't related (with the exception of expressions that depend on the same plugin type.)
+
+These ones might be the most helpful expressions, but they are the most basic ones.
+
 ## Last Damager Of Entity
 **Usage:** last (damager/attacker) [of] <entity>
 
