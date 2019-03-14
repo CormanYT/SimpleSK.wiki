@@ -144,7 +144,7 @@ These are tags which store data inside of an entity. These are deleted on the de
 
 **Example:**
 
-![](https://i.imgur.com/my2VJ57.jpg)
+![](https://i.imgur.com/w1YUejN.jpg)
 
 ## Set Tag NAME Of Entity To TEXT
 
@@ -154,7 +154,7 @@ These are tags which store data inside of an entity. These are deleted on the de
 
 **Example:**
 
-![](https://i.imgur.com/44WrXCG.jpg)
+![](https://i.imgur.com/my2VJ57.jpg)
 
 ## Increase Tag Name Of Entity By Number
 
@@ -164,7 +164,7 @@ These are tags which store data inside of an entity. These are deleted on the de
 
 **Example:**
 
-![](https://i.imgur.com/2m1Cqb6.jpg)
+![](https://i.imgur.com/44WrXCG.jpg)
 
 ## Remove Number From Tag NAME Of Entity
 
@@ -172,11 +172,19 @@ These are tags which store data inside of an entity. These are deleted on the de
 
 **Description:** Decrease a tag of an entity by a number.
 
+**Example:**
+
+![](https://i.imgur.com/2m1Cqb6.jpg)
+
 ## Delete Tag NAME Of Entity
 
 **Usage:** delete tag NAME of ENTITY
 
 **Description:** Completely delete a certain tag of an entity.
+
+**Example:**
+
+![](https://i.imgur.com/hlEwgpq.jpg)
 
 # Cooldowns
 
